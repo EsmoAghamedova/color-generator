@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Quicksand:wght@300..700&family=Science+Gothic:wght@100..900&display=swap');
-*{
+
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -8,12 +9,13 @@
     font-weight: 200;
     font-style: normal;
 }
-header{
+
+header {
     padding: 10px 0;
     text-align: center;
 }
 
-main{
+main {
     margin: 20px auto;
     padding: 0 20px;
     max-width: 100%;
@@ -25,7 +27,8 @@ h2 {
     text-align: center;
     margin-bottom: 10px;
 }
-.rectangles{
+
+.rectangles {
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -34,6 +37,7 @@ h2 {
     flex-wrap: wrap;
     gap: 20px;
 }
+
 .rectangle {
     width: 250px;
     height: 150px;
@@ -41,7 +45,7 @@ h2 {
 
 }
 
-#generate-btn{
+#generate-btn {
     padding: 10px 20px;
     font-size: 16px;
     cursor: pointer;
@@ -52,9 +56,26 @@ h2 {
     margin-top: 10px;
 }
 
+.rectangle-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
 
+}
 
-footer{
+.copy {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    background-color: #a989c7;
+    color: white;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+footer {
     text-align: center;
     padding: 10px 0;
     position: fixed;
