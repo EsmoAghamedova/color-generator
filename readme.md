@@ -7,7 +7,8 @@ Generate **beautiful random colors** instantly! visualize them in rectangles. Pe
 ## ✨ Features
 - Click **Generate Color** to create **4 random colors**  
 - See **color names** and **live color preview**  
-- Built with **async JavaScript** and **TheColorAPI**  
+- Built with **async JavaScript** and **TheColorAPI**
+- copy **color HEX**  
 
 ---
 
@@ -25,7 +26,6 @@ Generate **beautiful random colors** instantly! visualize them in rectangles. Pe
 ---
 
 ## 💡 Next Ideas
-- Copy HEX/RGB to clipboard  
 - Fade-in animation for colors  
 - Let users choose **more than 4 colors**  
 - Add a small **loading effect**  
@@ -33,3 +33,4 @@ Generate **beautiful random colors** instantly! visualize them in rectangles. Pe
 ---
 
 ## ❤️ Made by Esmira Aghamedova ✌️
+
